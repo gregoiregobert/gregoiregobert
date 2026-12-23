@@ -25,6 +25,12 @@ Welcome to my GitHub profile!
 |:---:|
 | <a href="https://github.com/gregoiregobert/Pong"><img src="https://github.com/gregoiregobert/Pong/blob/master/assets/pong.gif?raw=true" width="250"></a> |
 
+## Mobile
+
+| Music Room |
+|:---:|
+| <a href="https://github.com/gregoiregobert/music-room"><img src="https://github.com/gregoiregobert/gregoiregobert/blob/main/assets/music-room.gif?raw=true" alt="Music Room - Live playlist voting" width="250"></a> |
+
 ## C Project
 
 | Philosophers |
